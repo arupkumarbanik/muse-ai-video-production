@@ -1,0 +1,8 @@
+.env
+.env.*
+*.key
+*.pem
+credentials/
+private-assets/
+renders/
+node_modules/
